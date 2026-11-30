@@ -12,7 +12,7 @@ Your desktop comes with everything you need: a console for searching logs, a ter
 - No experience needed. Everything you need to know is in the game.
 - Free, in your browser. No downloads, no accounts, no tracking.
 
-### ▶ [Play Cairn](https://play.YOURDOMAIN)
+### ▶ [Play Cairn](https://cairndesktop.com)
 
 > [!WARNING]
 > **Content warning:** for adults (18+). A psychological thriller with death, coercion and surveillance.
@@ -22,5 +22,3 @@ Your desktop comes with everything you need: a console for searching logs, a ter
 **Your privacy:** the game never talks to a server while you play. Progress is saved in your browser, so clearing your browser data starts you over.
 
 **Made by a small team** trying to make security easier to learn. Still in progress. Found a bug, got stuck, or want to tell us how it went? [Open an issue](../../issues/new/choose).
-
-The game's source code isn't published in this repo.
