@@ -8,7 +8,6 @@ Your desktop comes with everything you need: a console for searching logs, a ter
 
 - Learn to search security logs, one small question at a time
 - Learn the Linux commands investigators reach for first
-- Five chapters set in Montgomery County, Maryland, and Takoma, DC
 - No experience needed. Everything you need to know is in the game.
 - Free, in your browser. No downloads, no accounts, no tracking.
 
