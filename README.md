@@ -2,7 +2,7 @@
 
 Welcome to Cairn 0.3, your new desktop.
 
-You're Avery Lund, a freelance log analyst. Tonight a county detective needs someone to read the logs on a fraud case, and you said yes.
+You're Avery Lund, a freelance analyst. Tonight a county detective needs someone to read the logs on a fraud case, and you said yes.
 
 Your desktop comes with everything you need: a console for searching logs, a terminal, mail, messages, and the case file. Your password is `cairn`. Nobody else is logged in. ~~Nobody else is logged in.~~
 
